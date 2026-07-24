@@ -43,16 +43,16 @@ font-weight:bold;
 }
 
 .games{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:15px;
+display:flex;
+flex-direction:column;
+gap:18px;
 }
 
 .card{
 background:linear-gradient(135deg,#2d3255,#4a2b7d);
 border-radius:24px;
 padding:20px;
-height:170px;
+height:180px;
 display:flex;
 justify-content:center;
 align-items:center;
@@ -103,8 +103,12 @@ Top Up
 
 <div class="games">
 
-<div class="card">💣 Mines</div>
-
+<div class="card">
+<div>
+<h2>Mines</h2>
+<p>Avoid the bombs 💣</p>
+</div>
+</div>
 <div class="card">🎲 Dice</div>
 
 <div class="card">🚀 Rocket</div>
